@@ -68,7 +68,9 @@ test('deposit: confirm sends once, after review, through the flow functions', as
     onClick();
   });
   assert.deepEqual(s.names(), ['searchVaults', 'buildRoute', 'sendRouteTransaction', 'submitReceipt', 'pollStatus']);
-  assert.ok(text(root.root).includes('Deposit complete.'));
+  assert.ok(text(root.root).includes('Route settled.'));
+  assert.ok(text(root.root).includes('Load positions to check vault credit'));
+  assert.ok(!text(root.root).includes('Deposit complete.'));
   assert.equal(buttons(root, 'Confirm deposit').length, 0);
 });
 

@@ -366,7 +366,7 @@ export function EarnApp({ sdk, provider, start, confirmTx }: EarnAppProps) {
 function DepositResult({ outcome }: { outcome: DepositOutcome }) {
   switch (outcome.kind) {
     case 'success':
-      return <p role="status">Deposit complete. Intent {outcome.intentId}. Positions can take up to a minute to show it.</p>;
+      return <p role="status">Route settled. Intent {outcome.intentId}. Load positions to check vault credit; a new position can take up to a minute to appear.</p>;
     case 'failed':
     case 'expired':
       return <p role="alert" className="warning">Deposit {outcome.kind}. Intent {outcome.intentId}, source transaction {outcome.hash}.</p>;

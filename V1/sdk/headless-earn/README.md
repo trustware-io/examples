@@ -42,7 +42,7 @@ Open http://127.0.0.1:3000. Without a key, the page shows a notice and calls not
 - The source is a token on the wallet's current chain. Enter its address, or `0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE` for the native token, and an amount in its base units. The destination is the vault's chain and asset, and the position is credited to the connected wallet.
 - Nothing is sent until you review the deposit and click **Confirm deposit**. The SDK then requests any token approval the route lists for the exact amount, waits for it to confirm, and sends the deposit. Your wallet can ask twice.
 - The page refuses a route that is sponsored, is not on the source chain, or asks for an approval of another token or a larger amount.
-- **Submitted** is not **complete**. The page records the receipt, polls status, and says the deposit is complete only when status is `success`. A new position can take up to a minute to appear.
+- **Submitted** is not **settled**. The page records the receipt, polls status, and reports route settlement when status is `success`. Load positions to check vault credit; a new position can take up to a minute to appear. If the vault deposit call fails, some providers return the delivered tokens to the wallet instead; this fallback is not guaranteed. Check positions and the destination transaction before trying again.
 
 **Positions**
 
