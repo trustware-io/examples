@@ -5,8 +5,10 @@ Each SDK example is a standalone Next.js package with its own `package.json`, `a
 ## Examples
 
 - [Headless](./headless)
+- [Earn, headless](./headless-earn)
 - [EOA deposit widget](./widget/eoa_deposit_example)
 - [EOA swap widget](./widget/eoa_swap_example)
+- [EOA Earn widget](./widget/eoa_earn_example)
 - [Embedded swap widget](./widget/embedded_swap_example)
 - [Embedded deposit + withdraw widget](./widget/embedded_withdraw_example)
 

@@ -6,6 +6,7 @@ The widget examples are Next.js apps grouped by wallet ownership model.
 
 - [EOA deposit](./eoa_deposit_example) uses the Trustware widget with browser/injected wallet detection.
 - [EOA swap](./eoa_swap_example) enables swap mode for injected wallets.
+- [EOA Earn](./eoa_earn_example) enables swap mode with Earn vault deposits for injected wallets.
 
 ## Embedded Wallets
 

@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f3ed; color: #243a33; font-family: Arial, Helvetica, sans-serif; }
+.page { max-width: 720px; margin: auto; padding: 24px 16px; }
+.shell { background: #fff; border: 1px solid #e0e4db; border-radius: 12px; padding: 20px; overflow-wrap: anywhere; }
+.eyebrow { font-size: 11px; letter-spacing: 2px; font-weight: 700; }
+h1 { margin: 8px 0 12px; font-weight: 500; }

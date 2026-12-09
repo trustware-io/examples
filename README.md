@@ -14,8 +14,10 @@ Runnable examples for integrating Trustware through the React/TypeScript SDK or 
 
 - [Headless Next.js example](./V1/sdk/headless) - build routes with the SDK core API without the widget.
 - [Synchronous vault deposit](./V1/sdk/headless-vault-deposit) - standalone Spice USDC deposit UI with server-side headless SDK routing; live execution requires corridor configuration.
+- [Earn, headless](./V1/sdk/headless-earn) - find a vault, deposit into it, show positions and withdraw with the SDK core API and an injected wallet.
 - [EOA deposit widget](./V1/sdk/widget/eoa_deposit_example) - injected/browser wallet deposit flow.
 - [EOA swap widget](./V1/sdk/widget/eoa_swap_example) - injected/browser wallet swap flow.
+- [EOA Earn widget](./V1/sdk/widget/eoa_earn_example) - swap widget with Earn vault deposits enabled.
 - [Embedded swap widget](./V1/sdk/widget/embedded_swap_example) - Privy-style embedded wallet swap flow.
 - [Embedded deposit + withdraw widget](./V1/sdk/widget/embedded_withdraw_example) - Privy-style embedded wallet deposit flow (via the widget) plus a headless withdrawal flow.
 
